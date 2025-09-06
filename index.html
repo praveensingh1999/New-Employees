@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>New Employees</h1><br>
+    
+    <form>
+        <div class="form-container">
+     <div class="input" >
+        <label>Enter Name</label><br>
+        <input type="text" placeholder="Enter Name" id="name">
+        </div>
+
+        <div class="input">
+        <label>Enter Profession</label><br>
+        <input type="text" placeholder="Enter Profession" id="profession">
+     </div>
+       <div class="input">
+        <label>Enter Age</label><br>
+        <input type="number" placeholder="Enter Age" id="age">
+        </div>
+         </div>
+    </form>
+    <button onclick="getvalue()">Add User</button>
+   
+    <div class="status">
+      
+    </div>
+    <div class="data">
+        <h2>Added Employees</h2>
+        <div class="user">
+          <p id="empty">You have 0 Employees.</p>
+        </div>
+    </div>
+</div>
+    <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+.form-container{
+    display: flex;
+    margin-bottom: 30px;
+    margin-left: 30px;
+    justify-content: space-between;
+    margin-right: 30px;
+}
+*{
+    background-color: black;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    color: white;
+   
+}
+button{
+    background-color: white;
+    color: black;
+    margin-left: 30px;
+    width: 150px;
+    height: 45px;
+}
+h1{
+    margin-left: 30px;
+}
+h2{
+    margin-left: 30px;
+}
+input{
+    width:55vh;
+    margin-top: 10px;
+    height: 40px;
+    border: 2px solid white;
+    background-color: black;
+}
+.data{
+    margin-top: 35px;
+}
+.user{
+    margin-left: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.status{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+}
+.ech{
+    display: flex;
+    width: 400px;
+    height: 30px;
+    border: 2px solid black;
+    margin: 10px;
+
+    align-items: center;
+    justify-content: space-around;
+
+    border-radius: 5px;
+    padding-right: 10px;
+   
+}
